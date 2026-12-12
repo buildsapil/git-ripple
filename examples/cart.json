@@ -1,0 +1,6 @@
+{
+  "name": "cart",
+  "repo": "~/code/shop",
+  "trunk": "origin/main",
+  "branches": ["add-cart-model", "cart-api", "cart-page"]
+}
